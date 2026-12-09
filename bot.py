@@ -39,12 +39,12 @@ DB_PATH = os.getenv("DB_PATH", "community.db")
 # ================= ПРИВЕТСТВИЕ =================
 # Картинка: положи файл сюда -> musician_bot/assets/welcome.jpg
 # (если файла нет, бот отправит просто текст)
-WELCOME_IMAGE = Path(__file__).parent / "assets" / "welcome.jpg"
+WELCOME_IMAGE = Path(__file__).parent / "assets" / "welcome.png"
 
 # >>> ТЕКСТ ПРИВЕТСТВИЯ ВСТАВЛЯТЬ СЮДА <<<
 # Можно использовать HTML (<b>жирный</b>, <i>курсив</i>) и {mention} -
 # вместо него подставится ссылка на нового участника. Лимит подписи к фото: 1024 символа.
-WELCOME_TEXT = "тут приветствие"
+WELCOME_TEXT = "Привет, {mention} ! Добро пожаловать в ArhMusicHub, место для всех интересующихся музыкой людей!"
 
 # В какую тему отправлять приветствие (ID темы). 0 = основной чат (General).
 WELCOME_THREAD_ID = int(os.getenv("WELCOME_THREAD_ID", "0")) or None
